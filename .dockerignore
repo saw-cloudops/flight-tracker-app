@@ -1,0 +1,12 @@
+# Docker build မှာ မပါစေချင်တဲ့ files/folders
+node_modules
+npm-debug.log
+coverage
+.git
+.gitignore
+.github
+README.md
+.env
+.env.local
+*.test.js
+jest.config.js
